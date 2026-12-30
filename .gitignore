@@ -1,18 +1,22 @@
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
 venv/
 .venv/
-.env
 .pytest_cache/
+
+# Secrets
+.env
+
+# Node
 node_modules/
-frontend/node_modules/
-frontend/dist/
+dist/
+
+# Created by the ml scripts, see README.md
+backend/datasets/*.csv
+backend/ml/models/
+
+# Editor and system files
 .vscode/
-.idea/
 .DS_Store
 Thumbs.db
-*.log
-*.tmp
-datasets/raw/
